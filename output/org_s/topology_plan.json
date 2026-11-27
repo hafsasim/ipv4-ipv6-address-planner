@@ -1,0 +1,109 @@
+{
+  "organization": "Org-S",
+  "routers": {
+    "R1": [
+      {
+        "interface": "R1-eth0",
+        "subnet": "LAN-HQ",
+        "peer": null,
+        "ipv4": "192.168.1.1/26",
+        "ipv6": "2001:db8:1:1::1/64"
+      },
+      {
+        "interface": "R1-eth1",
+        "subnet": "Link-A",
+        "peer": "R2",
+        "ipv4": "192.168.1.113/30",
+        "ipv6": "2001:db8:1:f000::1/64"
+      },
+      {
+        "interface": "R1-eth2",
+        "subnet": "Link-B",
+        "peer": "R3",
+        "ipv4": "192.168.1.117/30",
+        "ipv6": "2001:db8:1:f001::1/64"
+      }
+    ],
+    "R2": [
+      {
+        "interface": "R2-eth0",
+        "subnet": "LAN-B1",
+        "peer": null,
+        "ipv4": "192.168.1.65/27",
+        "ipv6": "2001:db8:1:2::1/64"
+      },
+      {
+        "interface": "R2-eth1",
+        "subnet": "Link-A",
+        "peer": "R1",
+        "ipv4": "192.168.1.114/30",
+        "ipv6": "2001:db8:1:f000::2/64"
+      }
+    ],
+    "R3": [
+      {
+        "interface": "R3-eth0",
+        "subnet": "LAN-B2",
+        "peer": null,
+        "ipv4": "192.168.1.97/28",
+        "ipv6": "2001:db8:1:3::1/64"
+      },
+      {
+        "interface": "R3-eth1",
+        "subnet": "Link-B",
+        "peer": "R1",
+        "ipv4": "192.168.1.118/30",
+        "ipv6": "2001:db8:1:f001::2/64"
+      }
+    ]
+  },
+  "hosts": [
+    {
+      "name": "PC1",
+      "lan": "LAN-HQ",
+      "router": "R1",
+      "ipv4": "192.168.1.2/26",
+      "ipv6": "2001:db8:1:1::2/64",
+      "gateway4": "192.168.1.1",
+      "gateway6": "2001:db8:1:1::1"
+    },
+    {
+      "name": "PC2",
+      "lan": "LAN-B1",
+      "router": "R2",
+      "ipv4": "192.168.1.66/27",
+      "ipv6": "2001:db8:1:2::2/64",
+      "gateway4": "192.168.1.65",
+      "gateway6": "2001:db8:1:2::1"
+    },
+    {
+      "name": "PC3",
+      "lan": "LAN-B2",
+      "router": "R3",
+      "ipv4": "192.168.1.98/28",
+      "ipv6": "2001:db8:1:3::2/64",
+      "gateway4": "192.168.1.97",
+      "gateway6": "2001:db8:1:3::1"
+    }
+  ],
+  "links": [
+    {
+      "name": "Link-A",
+      "routers": [
+        "R1",
+        "R2"
+      ],
+      "ipv4": "192.168.1.112/30",
+      "ipv6": "2001:db8:1:f000::/64"
+    },
+    {
+      "name": "Link-B",
+      "routers": [
+        "R1",
+        "R3"
+      ],
+      "ipv4": "192.168.1.116/30",
+      "ipv6": "2001:db8:1:f001::/64"
+    }
+  ]
+}

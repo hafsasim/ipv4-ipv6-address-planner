@@ -1,0 +1,56 @@
+{
+  "name": "Org-S",
+  "ipv4_block": "192.168.1.0/24",
+  "ipv6_block": "2001:db8:1::/48",
+  "growth": 0.2,
+  "sites": [
+    {
+      "name": "HQ",
+      "router": "R1"
+    },
+    {
+      "name": "B1",
+      "router": "R2"
+    },
+    {
+      "name": "B2",
+      "router": "R3"
+    }
+  ],
+  "subnets": [
+    {
+      "name": "LAN-HQ",
+      "type": "lan",
+      "site": "HQ",
+      "hosts": 50
+    },
+    {
+      "name": "LAN-B1",
+      "type": "lan",
+      "site": "B1",
+      "hosts": 20
+    },
+    {
+      "name": "LAN-B2",
+      "type": "lan",
+      "site": "B2",
+      "hosts": 10
+    },
+    {
+      "name": "Link-A",
+      "type": "p2p",
+      "between": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "name": "Link-B",
+      "type": "p2p",
+      "between": [
+        "R1",
+        "R3"
+      ]
+    }
+  ]
+}

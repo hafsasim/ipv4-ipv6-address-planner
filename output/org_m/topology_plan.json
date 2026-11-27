@@ -1,0 +1,278 @@
+{
+  "organization": "Org-M",
+  "routers": {
+    "R1": [
+      {
+        "interface": "R1-eth0",
+        "subnet": "LAN-HQ-1",
+        "peer": null,
+        "ipv4": "172.16.0.1/25",
+        "ipv6": "2001:db8:2:1::1/64"
+      },
+      {
+        "interface": "R1-eth1",
+        "subnet": "LAN-HQ-2",
+        "peer": null,
+        "ipv4": "172.16.0.129/26",
+        "ipv6": "2001:db8:2:2::1/64"
+      },
+      {
+        "interface": "R1-eth2",
+        "subnet": "LAN-HQ-3",
+        "peer": null,
+        "ipv4": "172.16.0.193/26",
+        "ipv6": "2001:db8:2:3::1/64"
+      },
+      {
+        "interface": "R1-eth3",
+        "subnet": "Link-1",
+        "peer": "R2",
+        "ipv4": "172.16.1.169/30",
+        "ipv6": "2001:db8:2:f000::1/64"
+      },
+      {
+        "interface": "R1-eth4",
+        "subnet": "Link-2",
+        "peer": "R3",
+        "ipv4": "172.16.1.173/30",
+        "ipv6": "2001:db8:2:f001::1/64"
+      },
+      {
+        "interface": "R1-eth5",
+        "subnet": "Link-3",
+        "peer": "R4",
+        "ipv4": "172.16.1.177/30",
+        "ipv6": "2001:db8:2:f002::1/64"
+      }
+    ],
+    "R2": [
+      {
+        "interface": "R2-eth0",
+        "subnet": "LAN-B1-1",
+        "peer": null,
+        "ipv4": "172.16.1.1/27",
+        "ipv6": "2001:db8:2:4::1/64"
+      },
+      {
+        "interface": "R2-eth1",
+        "subnet": "LAN-B1-2",
+        "peer": null,
+        "ipv4": "172.16.1.33/27",
+        "ipv6": "2001:db8:2:5::1/64"
+      },
+      {
+        "interface": "R2-eth2",
+        "subnet": "LAN-B1-3",
+        "peer": null,
+        "ipv4": "172.16.1.65/27",
+        "ipv6": "2001:db8:2:6::1/64"
+      },
+      {
+        "interface": "R2-eth3",
+        "subnet": "Link-1",
+        "peer": "R1",
+        "ipv4": "172.16.1.170/30",
+        "ipv6": "2001:db8:2:f000::2/64"
+      }
+    ],
+    "R3": [
+      {
+        "interface": "R3-eth0",
+        "subnet": "LAN-B2-1",
+        "peer": null,
+        "ipv4": "172.16.1.97/28",
+        "ipv6": "2001:db8:2:7::1/64"
+      },
+      {
+        "interface": "R3-eth1",
+        "subnet": "LAN-B2-2",
+        "peer": null,
+        "ipv4": "172.16.1.113/28",
+        "ipv6": "2001:db8:2:8::1/64"
+      },
+      {
+        "interface": "R3-eth2",
+        "subnet": "LAN-B2-3",
+        "peer": null,
+        "ipv4": "172.16.1.129/28",
+        "ipv6": "2001:db8:2:9::1/64"
+      },
+      {
+        "interface": "R3-eth3",
+        "subnet": "Link-2",
+        "peer": "R1",
+        "ipv4": "172.16.1.174/30",
+        "ipv6": "2001:db8:2:f001::2/64"
+      }
+    ],
+    "R4": [
+      {
+        "interface": "R4-eth0",
+        "subnet": "LAN-B3-1",
+        "peer": null,
+        "ipv4": "172.16.1.145/29",
+        "ipv6": "2001:db8:2:a::1/64"
+      },
+      {
+        "interface": "R4-eth1",
+        "subnet": "LAN-B3-2",
+        "peer": null,
+        "ipv4": "172.16.1.153/29",
+        "ipv6": "2001:db8:2:b::1/64"
+      },
+      {
+        "interface": "R4-eth2",
+        "subnet": "LAN-B3-3",
+        "peer": null,
+        "ipv4": "172.16.1.161/29",
+        "ipv6": "2001:db8:2:c::1/64"
+      },
+      {
+        "interface": "R4-eth3",
+        "subnet": "Link-3",
+        "peer": "R1",
+        "ipv4": "172.16.1.178/30",
+        "ipv6": "2001:db8:2:f002::2/64"
+      }
+    ]
+  },
+  "hosts": [
+    {
+      "name": "PC1",
+      "lan": "LAN-HQ-1",
+      "router": "R1",
+      "ipv4": "172.16.0.2/25",
+      "ipv6": "2001:db8:2:1::2/64",
+      "gateway4": "172.16.0.1",
+      "gateway6": "2001:db8:2:1::1"
+    },
+    {
+      "name": "PC2",
+      "lan": "LAN-HQ-2",
+      "router": "R1",
+      "ipv4": "172.16.0.130/26",
+      "ipv6": "2001:db8:2:2::2/64",
+      "gateway4": "172.16.0.129",
+      "gateway6": "2001:db8:2:2::1"
+    },
+    {
+      "name": "PC3",
+      "lan": "LAN-HQ-3",
+      "router": "R1",
+      "ipv4": "172.16.0.194/26",
+      "ipv6": "2001:db8:2:3::2/64",
+      "gateway4": "172.16.0.193",
+      "gateway6": "2001:db8:2:3::1"
+    },
+    {
+      "name": "PC4",
+      "lan": "LAN-B1-1",
+      "router": "R2",
+      "ipv4": "172.16.1.2/27",
+      "ipv6": "2001:db8:2:4::2/64",
+      "gateway4": "172.16.1.1",
+      "gateway6": "2001:db8:2:4::1"
+    },
+    {
+      "name": "PC5",
+      "lan": "LAN-B1-2",
+      "router": "R2",
+      "ipv4": "172.16.1.34/27",
+      "ipv6": "2001:db8:2:5::2/64",
+      "gateway4": "172.16.1.33",
+      "gateway6": "2001:db8:2:5::1"
+    },
+    {
+      "name": "PC6",
+      "lan": "LAN-B1-3",
+      "router": "R2",
+      "ipv4": "172.16.1.66/27",
+      "ipv6": "2001:db8:2:6::2/64",
+      "gateway4": "172.16.1.65",
+      "gateway6": "2001:db8:2:6::1"
+    },
+    {
+      "name": "PC7",
+      "lan": "LAN-B2-1",
+      "router": "R3",
+      "ipv4": "172.16.1.98/28",
+      "ipv6": "2001:db8:2:7::2/64",
+      "gateway4": "172.16.1.97",
+      "gateway6": "2001:db8:2:7::1"
+    },
+    {
+      "name": "PC8",
+      "lan": "LAN-B2-2",
+      "router": "R3",
+      "ipv4": "172.16.1.114/28",
+      "ipv6": "2001:db8:2:8::2/64",
+      "gateway4": "172.16.1.113",
+      "gateway6": "2001:db8:2:8::1"
+    },
+    {
+      "name": "PC9",
+      "lan": "LAN-B2-3",
+      "router": "R3",
+      "ipv4": "172.16.1.130/28",
+      "ipv6": "2001:db8:2:9::2/64",
+      "gateway4": "172.16.1.129",
+      "gateway6": "2001:db8:2:9::1"
+    },
+    {
+      "name": "PC10",
+      "lan": "LAN-B3-1",
+      "router": "R4",
+      "ipv4": "172.16.1.146/29",
+      "ipv6": "2001:db8:2:a::2/64",
+      "gateway4": "172.16.1.145",
+      "gateway6": "2001:db8:2:a::1"
+    },
+    {
+      "name": "PC11",
+      "lan": "LAN-B3-2",
+      "router": "R4",
+      "ipv4": "172.16.1.154/29",
+      "ipv6": "2001:db8:2:b::2/64",
+      "gateway4": "172.16.1.153",
+      "gateway6": "2001:db8:2:b::1"
+    },
+    {
+      "name": "PC12",
+      "lan": "LAN-B3-3",
+      "router": "R4",
+      "ipv4": "172.16.1.162/29",
+      "ipv6": "2001:db8:2:c::2/64",
+      "gateway4": "172.16.1.161",
+      "gateway6": "2001:db8:2:c::1"
+    }
+  ],
+  "links": [
+    {
+      "name": "Link-1",
+      "routers": [
+        "R1",
+        "R2"
+      ],
+      "ipv4": "172.16.1.168/30",
+      "ipv6": "2001:db8:2:f000::/64"
+    },
+    {
+      "name": "Link-2",
+      "routers": [
+        "R1",
+        "R3"
+      ],
+      "ipv4": "172.16.1.172/30",
+      "ipv6": "2001:db8:2:f001::/64"
+    },
+    {
+      "name": "Link-3",
+      "routers": [
+        "R1",
+        "R4"
+      ],
+      "ipv4": "172.16.1.176/30",
+      "ipv6": "2001:db8:2:f002::/64"
+    }
+  ]
+}

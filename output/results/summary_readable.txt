@@ -1,0 +1,108 @@
+=== Routing tables (summary routes) ===
+--- R1: ip route ---
+192.168.1.0/26 dev R1-eth0 proto kernel scope link src 192.168.1.1 
+192.168.1.64/27 via 192.168.1.114 dev R1-eth1 
+192.168.1.96/28 via 192.168.1.118 dev R1-eth2 
+192.168.1.112/30 dev R1-eth1 proto kernel scope link src 192.168.1.113 
+192.168.1.116/30 dev R1-eth2 proto kernel scope link src 192.168.1.117 
+
+--- R1: ip -6 route ---
+2001:db8:1:1::/64 dev R1-eth0 proto kernel metric 256 pref medium
+2001:db8:1:2::/64 via 2001:db8:1:f000::2 dev R1-eth1 metric 1024 pref medium
+2001:db8:1:3::/64 via 2001:db8:1:f001::2 dev R1-eth2 metric 1024 pref medium
+2001:db8:1:f000::/64 dev R1-eth1 proto kernel metric 256 pref medium
+2001:db8:1:f001::/64 dev R1-eth2 proto kernel metric 256 pref medium
+fe80::/64 dev R1-eth1 proto kernel metric 256 pref medium
+fe80::/64 dev R1-eth2 proto kernel metric 256 pref medium
+fe80::/64 dev R1-eth0 proto kernel metric 256 pref medium
+
+--- R2: ip route ---
+192.168.1.0/25 via 192.168.1.113 dev R2-eth1 
+192.168.1.64/27 dev R2-eth0 proto kernel scope link src 192.168.1.65 
+192.168.1.112/30 dev R2-eth1 proto kernel scope link src 192.168.1.114 
+
+--- R2: ip -6 route ---
+2001:db8:1:2::/64 dev R2-eth0 proto kernel metric 256 pref medium
+2001:db8:1:f000::/64 dev R2-eth1 proto kernel metric 256 pref medium
+2001:db8:1::/48 via 2001:db8:1:f000::1 dev R2-eth1 metric 1024 pref medium
+fe80::/64 dev R2-eth0 proto kernel metric 256 pref medium
+fe80::/64 dev R2-eth1 proto kernel metric 256 pref medium
+
+--- R3: ip route ---
+192.168.1.0/25 via 192.168.1.117 dev R3-eth1 
+192.168.1.96/28 dev R3-eth0 proto kernel scope link src 192.168.1.97 
+192.168.1.116/30 dev R3-eth1 proto kernel scope link src 192.168.1.118 
+
+--- R3: ip -6 route ---
+2001:db8:1:3::/64 dev R3-eth0 proto kernel metric 256 pref medium
+2001:db8:1:f001::/64 dev R3-eth1 proto kernel metric 256 pref medium
+2001:db8:1::/48 via 2001:db8:1:f001::1 dev R3-eth1 metric 1024 pref medium
+fe80::/64 dev R3-eth0 proto kernel metric 256 pref medium
+fe80::/64 dev R3-eth1 proto kernel metric 256 pref medium
+
+=== Reachability: every host to every host and router interface, 3 pings each ===
+PC1 -> PC2 IPv4 192.168.1.66: PASS
+PC1 -> PC2 IPv6 2001:db8:1:2::2: PASS
+PC1 -> PC3 IPv4 192.168.1.98: PASS
+PC1 -> PC3 IPv6 2001:db8:1:3::2: PASS
+PC1 -> R1 IPv4 192.168.1.1: PASS
+PC1 -> R1 IPv6 2001:db8:1:1::1: PASS
+PC1 -> R1 IPv4 192.168.1.113: PASS
+PC1 -> R1 IPv6 2001:db8:1:f000::1: PASS
+PC1 -> R1 IPv4 192.168.1.117: PASS
+PC1 -> R1 IPv6 2001:db8:1:f001::1: PASS
+PC1 -> R2 IPv4 192.168.1.65: PASS
+PC1 -> R2 IPv6 2001:db8:1:2::1: PASS
+PC1 -> R2 IPv4 192.168.1.114: PASS
+PC1 -> R2 IPv6 2001:db8:1:f000::2: PASS
+PC1 -> R3 IPv4 192.168.1.97: PASS
+PC1 -> R3 IPv6 2001:db8:1:3::1: PASS
+PC1 -> R3 IPv4 192.168.1.118: PASS
+PC1 -> R3 IPv6 2001:db8:1:f001::2: PASS
+PC2 -> PC1 IPv4 192.168.1.2: PASS
+PC2 -> PC1 IPv6 2001:db8:1:1::2: PASS
+PC2 -> PC3 IPv4 192.168.1.98: PASS
+PC2 -> PC3 IPv6 2001:db8:1:3::2: PASS
+PC2 -> R1 IPv4 192.168.1.1: PASS
+PC2 -> R1 IPv6 2001:db8:1:1::1: PASS
+PC2 -> R1 IPv4 192.168.1.113: PASS
+PC2 -> R1 IPv6 2001:db8:1:f000::1: PASS
+PC2 -> R1 IPv4 192.168.1.117: PASS
+PC2 -> R1 IPv6 2001:db8:1:f001::1: PASS
+PC2 -> R2 IPv4 192.168.1.65: PASS
+PC2 -> R2 IPv6 2001:db8:1:2::1: PASS
+PC2 -> R2 IPv4 192.168.1.114: PASS
+PC2 -> R2 IPv6 2001:db8:1:f000::2: PASS
+PC2 -> R3 IPv4 192.168.1.97: PASS
+PC2 -> R3 IPv6 2001:db8:1:3::1: PASS
+PC2 -> R3 IPv4 192.168.1.118: PASS
+PC2 -> R3 IPv6 2001:db8:1:f001::2: PASS
+PC3 -> PC1 IPv4 192.168.1.2: PASS
+PC3 -> PC1 IPv6 2001:db8:1:1::2: PASS
+PC3 -> PC2 IPv4 192.168.1.66: PASS
+PC3 -> PC2 IPv6 2001:db8:1:2::2: PASS
+PC3 -> R1 IPv4 192.168.1.1: PASS
+PC3 -> R1 IPv6 2001:db8:1:1::1: PASS
+PC3 -> R1 IPv4 192.168.1.113: PASS
+PC3 -> R1 IPv6 2001:db8:1:f000::1: PASS
+PC3 -> R1 IPv4 192.168.1.117: PASS
+PC3 -> R1 IPv6 2001:db8:1:f001::1: PASS
+PC3 -> R2 IPv4 192.168.1.65: PASS
+PC3 -> R2 IPv6 2001:db8:1:2::1: PASS
+PC3 -> R2 IPv4 192.168.1.114: PASS
+PC3 -> R2 IPv6 2001:db8:1:f000::2: PASS
+PC3 -> R3 IPv4 192.168.1.97: PASS
+PC3 -> R3 IPv6 2001:db8:1:3::1: PASS
+PC3 -> R3 IPv4 192.168.1.118: PASS
+PC3 -> R3 IPv6 2001:db8:1:f001::2: PASS
+Reachability pass rate: 54/54 = 100.0%
+=== traceroute PC1 -> PC3 ===
+traceroute to 192.168.1.98 (192.168.1.98), 30 hops max, 60 byte packets
+ 1  192.168.1.1  0.700 ms  0.013 ms  0.006 ms
+ 2  192.168.1.118  0.019 ms  0.016 ms  0.010 ms
+ 3  192.168.1.98  0.024 ms  0.010 ms  0.010 ms
+
+traceroute to 2001:db8:1:3::2 (2001:db8:1:3::2), 30 hops max, 80 byte packets
+ 1  2001:db8:1:1::1  0.124 ms  0.013 ms  0.015 ms
+ 2  2001:db8:1:f001::2  0.017 ms  0.011 ms  0.014 ms
+ 3  2001:db8:1:3::2  0.016 ms  0.014 ms  0.015 ms

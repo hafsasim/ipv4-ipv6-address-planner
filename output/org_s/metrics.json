@@ -1,0 +1,67 @@
+{
+  "organization": "Org-S",
+  "subnets": 5,
+  "routers": 3,
+  "vlsm": {
+    "required": 100,
+    "allocated": 120,
+    "wasted": 20,
+    "utilization": 83.3,
+    "fits": true
+  },
+  "flsm": {
+    "prefixlen": 26,
+    "required": 100,
+    "allocated": 320,
+    "wasted": 220,
+    "utilization": 31.2,
+    "fits": false,
+    "block_size": 256,
+    "shortfall": 64
+  },
+  "alloc_time_ms": 0.112,
+  "route_counts": {
+    "R1": {
+      "ipv4": {
+        "before": 2,
+        "after": 2
+      },
+      "ipv6": {
+        "before": 2,
+        "after": 2
+      }
+    },
+    "R2": {
+      "ipv4": {
+        "before": 3,
+        "after": 1
+      },
+      "ipv6": {
+        "before": 3,
+        "after": 1
+      }
+    },
+    "R3": {
+      "ipv4": {
+        "before": 3,
+        "after": 1
+      },
+      "ipv6": {
+        "before": 3,
+        "after": 1
+      }
+    }
+  },
+  "upstream": {
+    "ipv4": {
+      "before": 5,
+      "after": 1,
+      "summary": "192.168.1.0/25"
+    },
+    "ipv6": {
+      "before": 5,
+      "after": 1,
+      "summary": "2001:db8:1::/48"
+    }
+  }
+}

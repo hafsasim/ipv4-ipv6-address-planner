@@ -1,0 +1,11 @@
+R1 R1-eth1:
+qdisc tbf 10: root refcnt 5 rate 10Mbit burst 4Kb lat 400ms 
+
+R1 R1-eth2:
+qdisc tbf 10: root refcnt 5 rate 10Mbit burst 4Kb lat 400ms 
+
+R2 R2-eth1:
+qdisc tbf 10: root refcnt 5 rate 10Mbit burst 4Kb lat 400ms 
+
+R3 R3-eth1:
+qdisc tbf 10: root refcnt 5 rate 10Mbit burst 4Kb lat 400ms 

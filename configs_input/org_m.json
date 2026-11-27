@@ -1,0 +1,122 @@
+{
+  "name": "Org-M",
+  "ipv4_block": "172.16.0.0/22",
+  "ipv6_block": "2001:db8:2::/48",
+  "growth": 0.2,
+  "sites": [
+    {
+      "name": "HQ",
+      "router": "R1"
+    },
+    {
+      "name": "B1",
+      "router": "R2"
+    },
+    {
+      "name": "B2",
+      "router": "R3"
+    },
+    {
+      "name": "B3",
+      "router": "R4"
+    }
+  ],
+  "subnets": [
+    {
+      "name": "LAN-HQ-1",
+      "type": "lan",
+      "site": "HQ",
+      "hosts": 100
+    },
+    {
+      "name": "LAN-HQ-2",
+      "type": "lan",
+      "site": "HQ",
+      "hosts": 50
+    },
+    {
+      "name": "LAN-HQ-3",
+      "type": "lan",
+      "site": "HQ",
+      "hosts": 30
+    },
+    {
+      "name": "LAN-B1-1",
+      "type": "lan",
+      "site": "B1",
+      "hosts": 25
+    },
+    {
+      "name": "LAN-B1-2",
+      "type": "lan",
+      "site": "B1",
+      "hosts": 20
+    },
+    {
+      "name": "LAN-B1-3",
+      "type": "lan",
+      "site": "B1",
+      "hosts": 12
+    },
+    {
+      "name": "LAN-B2-1",
+      "type": "lan",
+      "site": "B2",
+      "hosts": 10
+    },
+    {
+      "name": "LAN-B2-2",
+      "type": "lan",
+      "site": "B2",
+      "hosts": 8
+    },
+    {
+      "name": "LAN-B2-3",
+      "type": "lan",
+      "site": "B2",
+      "hosts": 6
+    },
+    {
+      "name": "LAN-B3-1",
+      "type": "lan",
+      "site": "B3",
+      "hosts": 5
+    },
+    {
+      "name": "LAN-B3-2",
+      "type": "lan",
+      "site": "B3",
+      "hosts": 4
+    },
+    {
+      "name": "LAN-B3-3",
+      "type": "lan",
+      "site": "B3",
+      "hosts": 3
+    },
+    {
+      "name": "Link-1",
+      "type": "p2p",
+      "between": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "name": "Link-2",
+      "type": "p2p",
+      "between": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "name": "Link-3",
+      "type": "p2p",
+      "between": [
+        "R1",
+        "R4"
+      ]
+    }
+  ]
+}

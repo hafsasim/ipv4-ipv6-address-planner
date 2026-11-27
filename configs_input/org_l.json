@@ -1,0 +1,296 @@
+{
+  "name": "Org-L",
+  "ipv4_block": "10.0.0.0/16",
+  "ipv6_block": "2001:db8:3::/48",
+  "growth": 0.2,
+  "sites": [
+    {
+      "name": "HQ",
+      "router": "R1"
+    },
+    {
+      "name": "B1",
+      "router": "R2"
+    },
+    {
+      "name": "B2",
+      "router": "R3"
+    },
+    {
+      "name": "B3",
+      "router": "R4"
+    },
+    {
+      "name": "B4",
+      "router": "R5"
+    },
+    {
+      "name": "B5",
+      "router": "R6"
+    },
+    {
+      "name": "B6",
+      "router": "R7"
+    },
+    {
+      "name": "B7",
+      "router": "R8"
+    }
+  ],
+  "subnets": [
+    {
+      "name": "LAN-HQ-1",
+      "type": "lan",
+      "site": "HQ",
+      "hosts": 200
+    },
+    {
+      "name": "LAN-HQ-2",
+      "type": "lan",
+      "site": "HQ",
+      "hosts": 120
+    },
+    {
+      "name": "LAN-HQ-3",
+      "type": "lan",
+      "site": "HQ",
+      "hosts": 60
+    },
+    {
+      "name": "LAN-HQ-4",
+      "type": "lan",
+      "site": "HQ",
+      "hosts": 50
+    },
+    {
+      "name": "LAN-HQ-5",
+      "type": "lan",
+      "site": "HQ",
+      "hosts": 40
+    },
+    {
+      "name": "LAN-B1-1",
+      "type": "lan",
+      "site": "B1",
+      "hosts": 30
+    },
+    {
+      "name": "LAN-B1-2",
+      "type": "lan",
+      "site": "B1",
+      "hosts": 25
+    },
+    {
+      "name": "LAN-B1-3",
+      "type": "lan",
+      "site": "B1",
+      "hosts": 20
+    },
+    {
+      "name": "LAN-B1-4",
+      "type": "lan",
+      "site": "B1",
+      "hosts": 15
+    },
+    {
+      "name": "LAN-B2-1",
+      "type": "lan",
+      "site": "B2",
+      "hosts": 12
+    },
+    {
+      "name": "LAN-B2-2",
+      "type": "lan",
+      "site": "B2",
+      "hosts": 10
+    },
+    {
+      "name": "LAN-B2-3",
+      "type": "lan",
+      "site": "B2",
+      "hosts": 8
+    },
+    {
+      "name": "LAN-B2-4",
+      "type": "lan",
+      "site": "B2",
+      "hosts": 6
+    },
+    {
+      "name": "LAN-B3-1",
+      "type": "lan",
+      "site": "B3",
+      "hosts": 5
+    },
+    {
+      "name": "LAN-B3-2",
+      "type": "lan",
+      "site": "B3",
+      "hosts": 200
+    },
+    {
+      "name": "LAN-B3-3",
+      "type": "lan",
+      "site": "B3",
+      "hosts": 120
+    },
+    {
+      "name": "LAN-B3-4",
+      "type": "lan",
+      "site": "B3",
+      "hosts": 60
+    },
+    {
+      "name": "LAN-B4-1",
+      "type": "lan",
+      "site": "B4",
+      "hosts": 50
+    },
+    {
+      "name": "LAN-B4-2",
+      "type": "lan",
+      "site": "B4",
+      "hosts": 40
+    },
+    {
+      "name": "LAN-B4-3",
+      "type": "lan",
+      "site": "B4",
+      "hosts": 30
+    },
+    {
+      "name": "LAN-B4-4",
+      "type": "lan",
+      "site": "B4",
+      "hosts": 25
+    },
+    {
+      "name": "LAN-B5-1",
+      "type": "lan",
+      "site": "B5",
+      "hosts": 20
+    },
+    {
+      "name": "LAN-B5-2",
+      "type": "lan",
+      "site": "B5",
+      "hosts": 15
+    },
+    {
+      "name": "LAN-B5-3",
+      "type": "lan",
+      "site": "B5",
+      "hosts": 12
+    },
+    {
+      "name": "LAN-B5-4",
+      "type": "lan",
+      "site": "B5",
+      "hosts": 10
+    },
+    {
+      "name": "LAN-B6-1",
+      "type": "lan",
+      "site": "B6",
+      "hosts": 8
+    },
+    {
+      "name": "LAN-B6-2",
+      "type": "lan",
+      "site": "B6",
+      "hosts": 6
+    },
+    {
+      "name": "LAN-B6-3",
+      "type": "lan",
+      "site": "B6",
+      "hosts": 5
+    },
+    {
+      "name": "LAN-B6-4",
+      "type": "lan",
+      "site": "B6",
+      "hosts": 200
+    },
+    {
+      "name": "LAN-B7-1",
+      "type": "lan",
+      "site": "B7",
+      "hosts": 120
+    },
+    {
+      "name": "LAN-B7-2",
+      "type": "lan",
+      "site": "B7",
+      "hosts": 60
+    },
+    {
+      "name": "LAN-B7-3",
+      "type": "lan",
+      "site": "B7",
+      "hosts": 50
+    },
+    {
+      "name": "LAN-B7-4",
+      "type": "lan",
+      "site": "B7",
+      "hosts": 40
+    },
+    {
+      "name": "Link-1",
+      "type": "p2p",
+      "between": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "name": "Link-2",
+      "type": "p2p",
+      "between": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "name": "Link-3",
+      "type": "p2p",
+      "between": [
+        "R1",
+        "R4"
+      ]
+    },
+    {
+      "name": "Link-4",
+      "type": "p2p",
+      "between": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "name": "Link-5",
+      "type": "p2p",
+      "between": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "name": "Link-6",
+      "type": "p2p",
+      "between": [
+        "R1",
+        "R7"
+      ]
+    },
+    {
+      "name": "Link-7",
+      "type": "p2p",
+      "between": [
+        "R1",
+        "R8"
+      ]
+    }
+  ]
+}

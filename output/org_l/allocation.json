@@ -1,0 +1,469 @@
+{
+  "organization": "Org-L",
+  "ipv4_block": "10.0.0.0/16",
+  "ipv6_block": "2001:db8:3::/48",
+  "growth": 0.2,
+  "subnets": [
+    {
+      "name": "LAN-HQ-1",
+      "type": "lan",
+      "hosts": 200,
+      "required": 240,
+      "prefixlen": 24,
+      "ipv4": "10.0.0.0/24",
+      "ipv6": "2001:db8:3:1::/64",
+      "router": "R1",
+      "between": []
+    },
+    {
+      "name": "LAN-HQ-2",
+      "type": "lan",
+      "hosts": 120,
+      "required": 144,
+      "prefixlen": 24,
+      "ipv4": "10.0.1.0/24",
+      "ipv6": "2001:db8:3:2::/64",
+      "router": "R1",
+      "between": []
+    },
+    {
+      "name": "LAN-HQ-3",
+      "type": "lan",
+      "hosts": 60,
+      "required": 72,
+      "prefixlen": 25,
+      "ipv4": "10.0.6.0/25",
+      "ipv6": "2001:db8:3:3::/64",
+      "router": "R1",
+      "between": []
+    },
+    {
+      "name": "LAN-HQ-4",
+      "type": "lan",
+      "hosts": 50,
+      "required": 60,
+      "prefixlen": 26,
+      "ipv4": "10.0.7.128/26",
+      "ipv6": "2001:db8:3:4::/64",
+      "router": "R1",
+      "between": []
+    },
+    {
+      "name": "LAN-HQ-5",
+      "type": "lan",
+      "hosts": 40,
+      "required": 48,
+      "prefixlen": 26,
+      "ipv4": "10.0.7.192/26",
+      "ipv6": "2001:db8:3:5::/64",
+      "router": "R1",
+      "between": []
+    },
+    {
+      "name": "LAN-B1-1",
+      "type": "lan",
+      "hosts": 30,
+      "required": 36,
+      "prefixlen": 26,
+      "ipv4": "10.0.8.0/26",
+      "ipv6": "2001:db8:3:6::/64",
+      "router": "R2",
+      "between": []
+    },
+    {
+      "name": "LAN-B1-2",
+      "type": "lan",
+      "hosts": 25,
+      "required": 30,
+      "prefixlen": 27,
+      "ipv4": "10.0.9.128/27",
+      "ipv6": "2001:db8:3:7::/64",
+      "router": "R2",
+      "between": []
+    },
+    {
+      "name": "LAN-B1-3",
+      "type": "lan",
+      "hosts": 20,
+      "required": 24,
+      "prefixlen": 27,
+      "ipv4": "10.0.9.160/27",
+      "ipv6": "2001:db8:3:8::/64",
+      "router": "R2",
+      "between": []
+    },
+    {
+      "name": "LAN-B1-4",
+      "type": "lan",
+      "hosts": 15,
+      "required": 18,
+      "prefixlen": 27,
+      "ipv4": "10.0.9.192/27",
+      "ipv6": "2001:db8:3:9::/64",
+      "router": "R2",
+      "between": []
+    },
+    {
+      "name": "LAN-B2-1",
+      "type": "lan",
+      "hosts": 12,
+      "required": 15,
+      "prefixlen": 27,
+      "ipv4": "10.0.9.224/27",
+      "ipv6": "2001:db8:3:a::/64",
+      "router": "R3",
+      "between": []
+    },
+    {
+      "name": "LAN-B2-2",
+      "type": "lan",
+      "hosts": 10,
+      "required": 12,
+      "prefixlen": 28,
+      "ipv4": "10.0.10.128/28",
+      "ipv6": "2001:db8:3:b::/64",
+      "router": "R3",
+      "between": []
+    },
+    {
+      "name": "LAN-B2-3",
+      "type": "lan",
+      "hosts": 8,
+      "required": 10,
+      "prefixlen": 28,
+      "ipv4": "10.0.10.144/28",
+      "ipv6": "2001:db8:3:c::/64",
+      "router": "R3",
+      "between": []
+    },
+    {
+      "name": "LAN-B2-4",
+      "type": "lan",
+      "hosts": 6,
+      "required": 8,
+      "prefixlen": 28,
+      "ipv4": "10.0.10.160/28",
+      "ipv6": "2001:db8:3:d::/64",
+      "router": "R3",
+      "between": []
+    },
+    {
+      "name": "LAN-B3-1",
+      "type": "lan",
+      "hosts": 5,
+      "required": 6,
+      "prefixlen": 29,
+      "ipv4": "10.0.10.224/29",
+      "ipv6": "2001:db8:3:e::/64",
+      "router": "R4",
+      "between": []
+    },
+    {
+      "name": "LAN-B3-2",
+      "type": "lan",
+      "hosts": 200,
+      "required": 240,
+      "prefixlen": 24,
+      "ipv4": "10.0.2.0/24",
+      "ipv6": "2001:db8:3:f::/64",
+      "router": "R4",
+      "between": []
+    },
+    {
+      "name": "LAN-B3-3",
+      "type": "lan",
+      "hosts": 120,
+      "required": 144,
+      "prefixlen": 24,
+      "ipv4": "10.0.3.0/24",
+      "ipv6": "2001:db8:3:10::/64",
+      "router": "R4",
+      "between": []
+    },
+    {
+      "name": "LAN-B3-4",
+      "type": "lan",
+      "hosts": 60,
+      "required": 72,
+      "prefixlen": 25,
+      "ipv4": "10.0.6.128/25",
+      "ipv6": "2001:db8:3:11::/64",
+      "router": "R4",
+      "between": []
+    },
+    {
+      "name": "LAN-B4-1",
+      "type": "lan",
+      "hosts": 50,
+      "required": 60,
+      "prefixlen": 26,
+      "ipv4": "10.0.8.64/26",
+      "ipv6": "2001:db8:3:12::/64",
+      "router": "R5",
+      "between": []
+    },
+    {
+      "name": "LAN-B4-2",
+      "type": "lan",
+      "hosts": 40,
+      "required": 48,
+      "prefixlen": 26,
+      "ipv4": "10.0.8.128/26",
+      "ipv6": "2001:db8:3:13::/64",
+      "router": "R5",
+      "between": []
+    },
+    {
+      "name": "LAN-B4-3",
+      "type": "lan",
+      "hosts": 30,
+      "required": 36,
+      "prefixlen": 26,
+      "ipv4": "10.0.8.192/26",
+      "ipv6": "2001:db8:3:14::/64",
+      "router": "R5",
+      "between": []
+    },
+    {
+      "name": "LAN-B4-4",
+      "type": "lan",
+      "hosts": 25,
+      "required": 30,
+      "prefixlen": 27,
+      "ipv4": "10.0.10.0/27",
+      "ipv6": "2001:db8:3:15::/64",
+      "router": "R5",
+      "between": []
+    },
+    {
+      "name": "LAN-B5-1",
+      "type": "lan",
+      "hosts": 20,
+      "required": 24,
+      "prefixlen": 27,
+      "ipv4": "10.0.10.32/27",
+      "ipv6": "2001:db8:3:16::/64",
+      "router": "R6",
+      "between": []
+    },
+    {
+      "name": "LAN-B5-2",
+      "type": "lan",
+      "hosts": 15,
+      "required": 18,
+      "prefixlen": 27,
+      "ipv4": "10.0.10.64/27",
+      "ipv6": "2001:db8:3:17::/64",
+      "router": "R6",
+      "between": []
+    },
+    {
+      "name": "LAN-B5-3",
+      "type": "lan",
+      "hosts": 12,
+      "required": 15,
+      "prefixlen": 27,
+      "ipv4": "10.0.10.96/27",
+      "ipv6": "2001:db8:3:18::/64",
+      "router": "R6",
+      "between": []
+    },
+    {
+      "name": "LAN-B5-4",
+      "type": "lan",
+      "hosts": 10,
+      "required": 12,
+      "prefixlen": 28,
+      "ipv4": "10.0.10.176/28",
+      "ipv6": "2001:db8:3:19::/64",
+      "router": "R6",
+      "between": []
+    },
+    {
+      "name": "LAN-B6-1",
+      "type": "lan",
+      "hosts": 8,
+      "required": 10,
+      "prefixlen": 28,
+      "ipv4": "10.0.10.192/28",
+      "ipv6": "2001:db8:3:1a::/64",
+      "router": "R7",
+      "between": []
+    },
+    {
+      "name": "LAN-B6-2",
+      "type": "lan",
+      "hosts": 6,
+      "required": 8,
+      "prefixlen": 28,
+      "ipv4": "10.0.10.208/28",
+      "ipv6": "2001:db8:3:1b::/64",
+      "router": "R7",
+      "between": []
+    },
+    {
+      "name": "LAN-B6-3",
+      "type": "lan",
+      "hosts": 5,
+      "required": 6,
+      "prefixlen": 29,
+      "ipv4": "10.0.10.232/29",
+      "ipv6": "2001:db8:3:1c::/64",
+      "router": "R7",
+      "between": []
+    },
+    {
+      "name": "LAN-B6-4",
+      "type": "lan",
+      "hosts": 200,
+      "required": 240,
+      "prefixlen": 24,
+      "ipv4": "10.0.4.0/24",
+      "ipv6": "2001:db8:3:1d::/64",
+      "router": "R7",
+      "between": []
+    },
+    {
+      "name": "LAN-B7-1",
+      "type": "lan",
+      "hosts": 120,
+      "required": 144,
+      "prefixlen": 24,
+      "ipv4": "10.0.5.0/24",
+      "ipv6": "2001:db8:3:1e::/64",
+      "router": "R8",
+      "between": []
+    },
+    {
+      "name": "LAN-B7-2",
+      "type": "lan",
+      "hosts": 60,
+      "required": 72,
+      "prefixlen": 25,
+      "ipv4": "10.0.7.0/25",
+      "ipv6": "2001:db8:3:1f::/64",
+      "router": "R8",
+      "between": []
+    },
+    {
+      "name": "LAN-B7-3",
+      "type": "lan",
+      "hosts": 50,
+      "required": 60,
+      "prefixlen": 26,
+      "ipv4": "10.0.9.0/26",
+      "ipv6": "2001:db8:3:20::/64",
+      "router": "R8",
+      "between": []
+    },
+    {
+      "name": "LAN-B7-4",
+      "type": "lan",
+      "hosts": 40,
+      "required": 48,
+      "prefixlen": 26,
+      "ipv4": "10.0.9.64/26",
+      "ipv6": "2001:db8:3:21::/64",
+      "router": "R8",
+      "between": []
+    },
+    {
+      "name": "Link-1",
+      "type": "p2p",
+      "hosts": 2,
+      "required": 2,
+      "prefixlen": 30,
+      "ipv4": "10.0.10.240/30",
+      "ipv6": "2001:db8:3:f000::/64",
+      "router": "",
+      "between": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "name": "Link-2",
+      "type": "p2p",
+      "hosts": 2,
+      "required": 2,
+      "prefixlen": 30,
+      "ipv4": "10.0.10.244/30",
+      "ipv6": "2001:db8:3:f001::/64",
+      "router": "",
+      "between": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "name": "Link-3",
+      "type": "p2p",
+      "hosts": 2,
+      "required": 2,
+      "prefixlen": 30,
+      "ipv4": "10.0.10.248/30",
+      "ipv6": "2001:db8:3:f002::/64",
+      "router": "",
+      "between": [
+        "R1",
+        "R4"
+      ]
+    },
+    {
+      "name": "Link-4",
+      "type": "p2p",
+      "hosts": 2,
+      "required": 2,
+      "prefixlen": 30,
+      "ipv4": "10.0.10.252/30",
+      "ipv6": "2001:db8:3:f003::/64",
+      "router": "",
+      "between": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "name": "Link-5",
+      "type": "p2p",
+      "hosts": 2,
+      "required": 2,
+      "prefixlen": 30,
+      "ipv4": "10.0.11.0/30",
+      "ipv6": "2001:db8:3:f004::/64",
+      "router": "",
+      "between": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "name": "Link-6",
+      "type": "p2p",
+      "hosts": 2,
+      "required": 2,
+      "prefixlen": 30,
+      "ipv4": "10.0.11.4/30",
+      "ipv6": "2001:db8:3:f005::/64",
+      "router": "",
+      "between": [
+        "R1",
+        "R7"
+      ]
+    },
+    {
+      "name": "Link-7",
+      "type": "p2p",
+      "hosts": 2,
+      "required": 2,
+      "prefixlen": 30,
+      "ipv4": "10.0.11.8/30",
+      "ipv6": "2001:db8:3:f006::/64",
+      "router": "",
+      "between": [
+        "R1",
+        "R8"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "organization": "Org-L",
+  "subnets": 40,
+  "routers": 8,
+  "vlsm": {
+    "required": 2024,
+    "allocated": 2828,
+    "wasted": 804,
+    "utilization": 71.6,
+    "fits": true
+  },
+  "flsm": {
+    "prefixlen": 24,
+    "required": 2024,
+    "allocated": 10240,
+    "wasted": 8216,
+    "utilization": 19.8,
+    "fits": true,
+    "block_size": 65536,
+    "shortfall": 0
+  },
+  "alloc_time_ms": 2.085,
+  "route_counts": {
+    "R1": {
+      "ipv4": {
+        "before": 28,
+        "after": 21
+      },
+      "ipv6": {
+        "before": 28,
+        "after": 14
+      }
+    },
+    "R2": {
+      "ipv4": {
+        "before": 35,
+        "after": 1
+      },
+      "ipv6": {
+        "before": 35,
+        "after": 1
+      }
+    },
+    "R3": {
+      "ipv4": {
+        "before": 35,
+        "after": 1
+      },
+      "ipv6": {
+        "before": 35,
+        "after": 1
+      }
+    },
+    "R4": {
+      "ipv4": {
+        "before": 35,
+        "after": 1
+      },
+      "ipv6": {
+        "before": 35,
+        "after": 1
+      }
+    },
+    "R5": {
+      "ipv4": {
+        "before": 35,
+        "after": 1
+      },
+      "ipv6": {
+        "before": 35,
+        "after": 1
+      }
+    },
+    "R6": {
+      "ipv4": {
+        "before": 35,
+        "after": 1
+      },
+      "ipv6": {
+        "before": 35,
+        "after": 1
+      }
+    },
+    "R7": {
+      "ipv4": {
+        "before": 35,
+        "after": 1
+      },
+      "ipv6": {
+        "before": 35,
+        "after": 1
+      }
+    },
+    "R8": {
+      "ipv4": {
+        "before": 35,
+        "after": 1
+      },
+      "ipv6": {
+        "before": 35,
+        "after": 1
+      }
+    }
+  },
+  "upstream": {
+    "ipv4": {
+      "before": 40,
+      "after": 1,
+      "summary": "10.0.0.0/20"
+    },
+    "ipv6": {
+      "before": 40,
+      "after": 1,
+      "summary": "2001:db8:3::/48"
+    }
+  }
+}

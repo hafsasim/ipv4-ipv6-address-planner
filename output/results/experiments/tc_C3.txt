@@ -1,0 +1,15 @@
+R1 R1-eth1:
+qdisc netem 1: root refcnt 5 limit 1000 delay 75ms loss 2.5% seed 4887794279155931867
+qdisc tbf 10: parent 1: rate 10Mbit burst 4Kb lat 400ms 
+
+R1 R1-eth2:
+qdisc netem 1: root refcnt 5 limit 1000 delay 75ms loss 2.5% seed 7906528329004395418
+qdisc tbf 10: parent 1: rate 10Mbit burst 4Kb lat 400ms 
+
+R2 R2-eth1:
+qdisc netem 1: root refcnt 5 limit 1000 delay 75ms loss 2.5% seed 16357188987414721982
+qdisc tbf 10: parent 1: rate 10Mbit burst 4Kb lat 400ms 
+
+R3 R3-eth1:
+qdisc netem 1: root refcnt 5 limit 1000 delay 75ms loss 2.5% seed 11998421579328978163
+qdisc tbf 10: parent 1: rate 10Mbit burst 4Kb lat 400ms 
