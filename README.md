@@ -358,11 +358,9 @@ Allocation results are deterministic and will match section 7.1 exactly except f
 
 ---
 
-## 12. AI-use disclosure
 
-See [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
 
-## 13. References
+## 12. References
 
 1. J. F. Kurose and K. W. Ross, *Computer Networking: A Top-Down Approach*, 8th ed. Pearson, 2021.
 2. V. Fuller and T. Li, "Classless Inter-domain Routing (CIDR)," RFC 4632, IETF, 2006.
