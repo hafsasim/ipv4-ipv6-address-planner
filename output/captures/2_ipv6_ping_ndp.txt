@@ -1,0 +1,11 @@
+capture on R1 R1-eth1
+PC1$ ping -6 -c 4 2001:db8:1:2::2
+PING 2001:db8:1:2::2 (2001:db8:1:2::2) 56 data bytes
+64 bytes from 2001:db8:1:2::2: icmp_seq=1 ttl=62 time=8.27 ms
+64 bytes from 2001:db8:1:2::2: icmp_seq=2 ttl=62 time=0.090 ms
+64 bytes from 2001:db8:1:2::2: icmp_seq=3 ttl=62 time=0.080 ms
+64 bytes from 2001:db8:1:2::2: icmp_seq=4 ttl=62 time=0.089 ms
+
+--- 2001:db8:1:2::2 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3047ms
+rtt min/avg/max/mdev = 0.080/2.132/8.272/3.544 ms

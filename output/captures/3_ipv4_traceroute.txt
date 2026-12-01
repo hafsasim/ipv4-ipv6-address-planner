@@ -1,0 +1,6 @@
+capture on PC1 PC1-eth0
+PC1$ traceroute -n 192.168.1.98
+traceroute to 192.168.1.98 (192.168.1.98), 30 hops max, 60 byte packets
+ 1  192.168.1.1  2.360 ms  0.019 ms  0.007 ms
+ 2  192.168.1.118  1.135 ms  0.038 ms  0.033 ms
+ 3  192.168.1.98  1.871 ms  0.046 ms  0.016 ms
